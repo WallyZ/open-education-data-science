@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "data-science",
+  "title": "Open Education Data Science",
+  "role": "content-repository",
+  "compatibleSuite": "open-education-suite",
+  "license": "CC-BY-4.0 for repo-authored metadata; linked third-party resources retain original licenses",
+  "attribution": "Open Education Data Science",
+  "paths": {
+    "studyPlans": "study-plans",
+    "resources": "resources",
+    "objectives": "objectives",
+    "assessments": "assessments"
+  },
+  "status": "seeded-empty"
+}
