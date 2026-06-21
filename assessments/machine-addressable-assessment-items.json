@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "courseId": "DS-101",
+  "items": [
+    {
+      "assessmentId": "ds-assessment-001-baseline-essay",
+      "type": "essay",
+      "objectiveIds": ["data-science:objectives/course/ds-101/question-and-evidence"],
+      "promptRef": "Baseline essay on how data analysis can mislead",
+      "evidenceRequired": ["question", "data concern", "method concern", "claim limit"],
+      "rubricRef": "assessments/data-science-assessment-bank.md"
+    },
+    {
+      "assessmentId": "ds-assessment-002-data-audit",
+      "type": "portfolio_artifact",
+      "objectiveIds": ["data-science:objectives/course/ds-101/data-audit"],
+      "promptRef": "Audit a dataset before analysis",
+      "evidenceRequired": ["missingness", "types", "duplicates", "measurement notes"],
+      "rubricRef": "assessments/data-science-assessment-bank.md"
+    },
+    {
+      "assessmentId": "ds-assessment-003-visualization-critique",
+      "type": "essay",
+      "objectiveIds": ["data-science:objectives/course/ds-101/visual-reasoning"],
+      "promptRef": "Critique and redesign a chart",
+      "evidenceRequired": ["chart purpose", "encoding critique", "redesign", "audience"],
+      "rubricRef": "assessments/data-science-assessment-bank.md"
+    },
+    {
+      "assessmentId": "ds-assessment-004-baseline-model",
+      "type": "project",
+      "objectiveIds": ["data-science:objectives/course/ds-101/baseline-modeling"],
+      "promptRef": "Build and explain a baseline model",
+      "evidenceRequired": ["baseline", "features", "metric", "comparison"],
+      "rubricRef": "assessments/data-science-assessment-bank.md"
+    },
+    {
+      "assessmentId": "ds-assessment-005-evaluation-memo",
+      "type": "decision_memo",
+      "objectiveIds": ["data-science:objectives/course/ds-101/evaluation-and-overfitting", "data-science:objectives/course/ds-101/communication"],
+      "promptRef": "Evaluate a model and write a decision memo",
+      "evidenceRequired": ["train test split", "metric", "error analysis", "recommendation"],
+      "rubricRef": "assessments/data-science-assessment-bank.md"
+    },
+    {
+      "assessmentId": "ds-assessment-006-causal-caution",
+      "type": "essay",
+      "objectiveIds": ["data-science:objectives/course/ds-101/causal-caution"],
+      "promptRef": "Separate association, prediction, and causal claims",
+      "evidenceRequired": ["association", "alternative explanation", "needed design", "claim revision"],
+      "rubricRef": "assessments/data-science-assessment-bank.md"
+    },
+    {
+      "assessmentId": "ds-assessment-007-capstone-defense",
+      "type": "oral_defense_and_portfolio",
+      "objectiveIds": ["data-science:objectives/course/ds-101/capstone-defense"],
+      "promptRef": "Defend and revise a complete analysis",
+      "evidenceRequired": ["reproducible workflow", "claim", "objection response", "revision"],
+      "rubricRef": "assessments/data-science-assessment-bank.md"
+    }
+  ]
+}

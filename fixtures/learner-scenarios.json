@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "courseId": "DS-101",
+  "scenarios": [
+    {
+      "learnerId": "spreadsheet-first",
+      "profile": "Understands tables but is not yet comfortable programming.",
+      "adaptation": "Use spreadsheet and chart examples before moving to notebooks."
+    },
+    {
+      "learnerId": "code-first-overclaimer",
+      "profile": "Can run notebooks but overstates what results prove.",
+      "adaptation": "Require claim limits, baseline comparison, and uncertainty language."
+    },
+    {
+      "learnerId": "math-anxious",
+      "profile": "Avoids statistics vocabulary.",
+      "adaptation": "Use visual intuition, small examples, retrieval practice, and gradual notation."
+    }
+  ]
+}

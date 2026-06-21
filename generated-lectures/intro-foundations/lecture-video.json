@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "courseId": "DS-101",
+  "objectiveIds": [
+    "data-science:objectives/course/ds-101/question-and-evidence",
+    "data-science:objectives/course/ds-101/data-audit",
+    "data-science:objectives/course/ds-101/communication"
+  ],
+  "title": "From Question To Evidence",
+  "targetDurationMinutes": 50,
+  "fixtureDurationSeconds": 180,
+  "mediaStatus": "deterministic-fixture",
+  "teacherPersonaRef": "generated-lectures/intro-foundations/persona-reference.json",
+  "segments": [
+    {
+      "id": "opening",
+      "kind": "lecture",
+      "durationSeconds": 45,
+      "boardPlan": "Write: question, data, method, uncertainty, claim.",
+      "transcript": "Data science starts with a question, not with a chart or a model. We ask what decision or understanding is needed, what evidence could speak to it, and what the evidence cannot prove."
+    },
+    {
+      "id": "worked-data-audit",
+      "kind": "board-work",
+      "durationSeconds": 75,
+      "boardPlan": "Draw a table with missing values, duplicate rows, outlier, and source note.",
+      "transcript": "Before modeling, we audit. Missing values, types, duplicates, outliers, and measurement choices tell us what claims are responsible."
+    },
+    {
+      "id": "pause-practice",
+      "kind": "checkpoint",
+      "durationSeconds": 30,
+      "overlay": "Pause and write one question, one needed dataset, and one limitation.",
+      "transcript": "Pause here. Write one question, one dataset that could help, and one limitation that would remain."
+    },
+    {
+      "id": "close",
+      "kind": "lecture",
+      "durationSeconds": 30,
+      "boardPlan": "Circle uncertainty and revision.",
+      "transcript": "Good data work makes uncertainty visible. We revise the claim when evidence improves or when a limitation becomes important."
+    }
+  ],
+  "practicePrompts": [
+    "Audit a small public dataset and list what you would not claim from it.",
+    "Write a memo that separates result, uncertainty, and recommendation."
+  ]
+}
